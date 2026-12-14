@@ -59,9 +59,9 @@
             <div class="col-md-8 text-center">
                 <div class="mb-3">
                     <span class="footer-logo">SMART PARKING</span>
-                    <span class="footer-logo-sub">SISTEM DATA KENDARAAN PARKIR</span>
+                    <span class="footer-logo-sub">GALASUS IT SUPPORT</span>
                 </div>
-                <p class="mb-0 mx-auto" style="max-width: 500px;">
+                <p class="mb-0 mx-auto" style="max-width: 700px;">
                     Aplikasi pengelolaan data kendaraan parkir: pencatatan plat nomor, jenis kendaraan,
                     pemilik, serta jam masuk dan jam keluar secara rapi dan terdokumentasi.
                 </p>
