@@ -8,8 +8,11 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         body {
-            min-height: 100vh;
-            background: linear-gradient(135deg, #12345e 0%, #194a87 55%, #2f7bd6 100%);
+        background-image: url("{{ asset('uploads/parkir/parking.jpg') }}");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
         }
 
         .btn-dark-blue {
@@ -29,7 +32,7 @@
 </head>
 <body>
     <div class="container vh-100 d-flex justify-content-center align-items-center">
-        <div class="card shadow-lg p-4 border-0" style="width: 410px; background: rgba(255, 255, 255, 0.95);">
+        <div class="card shadow-lg p-4 border-0" style="width: 410px; background: rgba(255, 255, 255, 0.95);"> 
             <div class="text-center mb-3">
                 <i class="fa-solid fa-square-parking fa-3x text-primary"></i>
             </div>
